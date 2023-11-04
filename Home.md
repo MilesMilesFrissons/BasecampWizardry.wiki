@@ -53,7 +53,7 @@ For those who wish to delve deeper into the arcane arts, our [Advanced Wizardry]
 Join our circle of mages by contributing to the BasecampWizardry project. Whether it's through spell enhancement, potion recipes, or documentation, your wisdom is welcome. See our [Contributor's Grimoire](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki/Contributor's-Grimoire) for more details.
 
 ## Support and Community
-Should you encounter any dragons or dark woods along your journey, our [Support and Community](https://chat.openai.com/c/b862d161-8c09-4a21-adc5-72019a8b3c90#support-and-community) section provides resources and contacts to aid you.
+Should you encounter any dragons or dark woods along your journey, our [Charm of Community Care](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki/The-Charm-of-Community-Care) section provides resources and contacts to aid you.
 
 ## Changelog and Updates
 Stay informed about the latest enchantments and updates to the library. Our [Changelog] is meticulously maintained by the keeper of records.
