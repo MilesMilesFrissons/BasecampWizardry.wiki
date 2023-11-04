@@ -7,7 +7,7 @@ Enchantment Epoch (v1.0.0 - 2023-11-04)
 
 **📚 Arcane Archives:** Unveiled a repository of knowledge, detailing the use of spells and incantations for project manipulation.
 
-**🧙‍♂️ Summoning the Projects: **Added incantations to summon project details from the aether, allowing wizards to inspect their mystical endeavors.
+**🧙‍♂️ Summoning the Projects:**Added incantations to summon project details from the aether, allowing wizards to inspect their mystical endeavors.
 
 **🌟 Project Details Enchantment**: Crafted a spell to reveal the hidden details of projects, from the last update to the list of participants.
 
@@ -23,7 +23,7 @@ Enchantment Epoch (v1.0.0 - 2023-11-04)
 
 **🧪 Advanced Wizardry:** Expanded the compendium with advanced techniques for seasoned sorcerers.
 
-**📜 Contributors' Grimoire: **Summoned a guide for those wishing to contribute their own spells to the library.
+**📜 Contributors' Grimoire:**Summoned a guide for those wishing to contribute their own spells to the library.
 
 **🤝 The Charm of Community Care:** Opened a portal to support and community resources, providing aid to those in need.
 
