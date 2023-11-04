@@ -50,7 +50,7 @@ Each spell is documented with examples in our [Arcane Archives](https://github.c
 For those who wish to delve deeper into the arcane arts, our [Advanced Wizardry](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki/Advanced-Wizardry) section covers complex filtering, direct communication with Basecamp spirits, and manipulating the sands of time (updating deadlines).
 
 ## Contribution and Collaboration
-Join our circle of mages by contributing to the BasecampWizardry project. Whether it's through spell enhancement, potion recipes, or documentation, your wisdom is welcome. See our [Contribution Guide] for more details.
+Join our circle of mages by contributing to the BasecampWizardry project. Whether it's through spell enhancement, potion recipes, or documentation, your wisdom is welcome. See our [Contributor's Grimoire](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki/Contributor's-Grimoire) for more details.
 
 ## Support and Community
 Should you encounter any dragons or dark woods along your journey, our [Support and Community](https://chat.openai.com/c/b862d161-8c09-4a21-adc5-72019a8b3c90#support-and-community) section provides resources and contacts to aid you.
