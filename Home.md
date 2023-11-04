@@ -34,7 +34,7 @@ To install BasecampWizardry, simply cast the following incantation in your termi
 bash
 Copy code
 pip install -r requirements.txt
-For more detailed instructions, see our [Installation Guide].
+For more detailed instructions, see our [Grimoire for the Novice](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki/Grimoire-for-the-Novice).
 
 ## Getting Started
 Begin your quest with BasecampWizardry by authenticating with the Basecamp spirits (APIs) and setting up your environment. Our [Getting Started] guide will walk you through the initial steps of setting up your magical workspace.
