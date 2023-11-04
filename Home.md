@@ -56,7 +56,7 @@ Join our circle of mages by contributing to the BasecampWizardry project. Whethe
 Should you encounter any dragons or dark woods along your journey, our [Charm of Community Care](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki/The-Charm-of-Community-Care) section provides resources and contacts to aid you.
 
 ## Changelog and Updates
-Stay informed about the latest enchantments and updates to the library. Our [Changelog] is meticulously maintained by the keeper of records.
+Stay informed about the latest enchantments and updates to the library. Our [Scroll of Updates](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki/Scroll-of-Updates) is meticulously maintained by the keeper of records.
 
 ## Contact the Mages
 For direct communication with the High Mages behind BasecampWizardry, visit our [Contact Page].
