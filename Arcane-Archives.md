@@ -18,6 +18,26 @@ for project in mystic_projects:
 ```
 Each project you summon will be listed with its title and essence, ready for you to command.
 
+## 🌱 Planting a Thought (Creating a Todo) 🌱
+To plant the seed of a new task and watch it grow into fruition, chant the following:
+
+```# Replace 'todo_list_id' with the id of the to-do list you wish to add to
+todo_item = basecamp.create_todo(todo_list_id=12345, content="Conquer the arcane bugs")
+print(f"🌿 New Task: {todo_item.content}")
+```
+This will add a new to-do item to your list, setting the stage for future accomplishments.
+
+## 🔮 Gazing into the Future (Fetching Upcoming Events) 🔮
+To peer into the mists of time and discern upcoming events, use this foresight charm:
+
+```# Replace 'project_id' with the id of the project whose future you wish to see
+upcoming_events = basecamp.get_project_events(project_id=12345)
+for event in upcoming_events:
+    print(f"🔮 Event: {event.title}")
+    print(f"📅 Date: {event.date}")
+```
+This will reveal the scheduled events and deadlines, allowing you to prepare and plan accordingly.
+
 ## 🌟 Project Details Enchantment 🌟
 To delve deeper into the secrets of a project, cast the following spell:
 
