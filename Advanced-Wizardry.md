@@ -43,7 +43,7 @@ Integrating with other magical systems
 
 Explore these enchantments to enhance your mastery over the BasecampWizardry library.
 
-📚 Further Studies 📚
+## 📚 Further Studies 📚
 Should you wish to expand your knowledge even further, consult the tomes of our [API Reference] and [Charm Catalogue](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki/Charm-Catalogue). Within these pages lie the secrets to unlocking the full potential of your magical prowess.
 
 Remember, with great power comes great responsibility. Use these advanced spells wisely, and may your projects flourish under your expert care. 🪄✨
