@@ -14,7 +14,7 @@ Embark on a mystical journey with BasecampWizardry, the enchanted library design
 [Changelog and Updates]
 [Contact the Mages]
 
-## # Introduction
+## Introduction
 
 BasecampWizardry is a grand library that has been carefully crafted to allow developers and sorcerers alike to communicate with Basecamp 4's APIs. Whether you're looking to manage your projects, conjure up tasks, or summon forth to-dos, this library is your grimoire for all things Basecamp.
 
