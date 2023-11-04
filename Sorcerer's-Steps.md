@@ -10,7 +10,7 @@ pip install basecampwizardry
 Your access token is the key to unlocking the arcane energies of Basecamp. Guard it well and use it to initialize your magical conduit.
 
 from basecampwizardry import BasecampWizardry
-# Replace 'your_ancient_token' with your actual Basecamp access token
+<!-- Replace 'your_ancient_token' with your actual Basecamp access token -->
 basecamp = BasecampWizardry(token="your_ancient_token")
 
 ## 🔍 Step 3: Scrying for Projects
