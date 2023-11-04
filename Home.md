@@ -39,7 +39,7 @@ For more detailed instructions, see our [Shaman's Software Strategies](https://g
 Begin your quest with BasecampWizardry by authenticating with the Basecamp spirits (APIs) and setting up your environment. Our [Grimoire for the Novice](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki/Grimoire-for-the-Novice) will walk you through the initial steps of setting up your magical workspace.
 
 ## Usage and Spells
-Learn the basic spells to interact with the Basecamp realm:[Sorcerer's Steps](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki/Sorcerer's-Steps)
+Learn the basic spells to interact with the Basecamp realm: [Sorcerer's Steps](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki/Sorcerer's-Steps)
 
 ## Summoning Your Projects
 Planting a Thought (Creating a Todo)
