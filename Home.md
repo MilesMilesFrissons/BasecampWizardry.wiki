@@ -31,9 +31,8 @@ For a full list of features, visit our [Charm Catalogue](https://github.com/Mile
 ## Installation
 To install BasecampWizardry, simply cast the following incantation in your terminal:
 
-bash
-Copy code
 pip install -r requirements.txt
+
 For more detailed instructions, see our [Shaman's Software Strategies](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki/Shaman's-Software-Setup.)
 
 ## Getting Started
