@@ -26,7 +26,7 @@ Enchanted Map Integration (Session Handling)
 Scroll of Forecasting (Rate Limit Management)
 Crystal Cache (Caching Mechanism)
 ... and many more spells for the modern wizard!
-For a full list of features, visit our [Features] section.
+For a full list of features, visit our [Charm Catalogue] section.
 
 ## Installation
 To install BasecampWizardry, simply cast the following incantation in your terminal:
