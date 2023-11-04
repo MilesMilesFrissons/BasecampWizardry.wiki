@@ -39,12 +39,12 @@ For more detailed instructions, see our [Shaman's Software Strategies](https://g
 Begin your quest with BasecampWizardry by authenticating with the Basecamp spirits (APIs) and setting up your environment. Our [Grimoire for the Novice](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki/Grimoire-for-the-Novice) will walk you through the initial steps of setting up your magical workspace.
 
 ## Usage and Spells
-Learn the basic spells to interact with the Basecamp realm:
+Learn the basic spells to interact with the Basecamp realm:[Sorcerer's Steps](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki/Sorcerer's-Steps)
 
 ## Summoning Your Projects
 Planting a Thought (Creating a Todo)
 Gazing into the Future (Fetching Upcoming Events)
-Each spell is documented with examples in our [Sorcerer's Steps](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki/Sorcerer's-Steps) section.
+Each spell is documented with examples in our [upcoming] section.
 
 ## Advanced Wizardry
 For those who wish to delve deeper into the arcane arts, our [Advanced Wizardry] section covers complex filtering, direct communication with Basecamp spirits, and manipulating the sands of time (updating deadlines).
