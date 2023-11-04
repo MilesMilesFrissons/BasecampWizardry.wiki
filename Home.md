@@ -1,7 +1,8 @@
 # Welcome to the BasecampWizardry Wiki
 Embark on a mystical journey with BasecampWizardry, the enchanted library designed to interface with the arcane and wondrous Basecamp 4 APIs. This magical tome serves as your guide through the realms of project management, where spells (API calls) and potions (tokens) intertwine to create a seamless adventure.
 
-📜 Table of Contents
+## 📜 Table of Contents
+
 [Introduction]
 [Features Overview]
 [Installation]
@@ -13,10 +14,11 @@ Embark on a mystical journey with BasecampWizardry, the enchanted library design
 [Changelog and Updates]
 [Contact the Mages]
 
-Introduction
+## # Introduction
+
 BasecampWizardry is a grand library that has been carefully crafted to allow developers and sorcerers alike to communicate with Basecamp 4's APIs. Whether you're looking to manage your projects, conjure up tasks, or summon forth to-dos, this library is your grimoire for all things Basecamp.
 
-Features Overview
+## Features Overview
 Our library is imbued with features that cater to every mage's needs:
 
 Automatic Potion Brewing (Token Management)
@@ -26,36 +28,36 @@ Crystal Cache (Caching Mechanism)
 ... and many more spells for the modern wizard!
 For a full list of features, visit our [Features] section.
 
-Installation
+## Installation
 To install BasecampWizardry, simply cast the following incantation in your terminal:
 
 bash
 Copy code
 pip install -r requirements.txt
-For more detailed instructions, see our [Installation Guide](https://chat.openai.com/c/b862d161-8c09-4a21-adc5-72019a8b3c90#installation).
+For more detailed instructions, see our [Installation Guide].
 
-Getting Started
+## Getting Started
 Begin your quest with BasecampWizardry by authenticating with the Basecamp spirits (APIs) and setting up your environment. Our [Getting Started] guide will walk you through the initial steps of setting up your magical workspace.
 
-Usage and Spells
+## Usage and Spells
 Learn the basic spells to interact with the Basecamp realm:
 
-Summoning Your Projects
+## Summoning Your Projects
 Planting a Thought (Creating a Todo)
 Gazing into the Future (Fetching Upcoming Events)
 Each spell is documented with examples in our [Usage and Spells] section.
 
-Advanced Wizardry
+## Advanced Wizardry
 For those who wish to delve deeper into the arcane arts, our [Advanced Wizardry] section covers complex filtering, direct communication with Basecamp spirits, and manipulating the sands of time (updating deadlines).
 
-Contribution and Collaboration
+## Contribution and Collaboration
 Join our circle of mages by contributing to the BasecampWizardry project. Whether it's through spell enhancement, potion recipes, or documentation, your wisdom is welcome. See our [Contribution Guide] for more details.
 
-Support and Community
+## Support and Community
 Should you encounter any dragons or dark woods along your journey, our [Support and Community](https://chat.openai.com/c/b862d161-8c09-4a21-adc5-72019a8b3c90#support-and-community) section provides resources and contacts to aid you.
 
-Changelog and Updates
+## Changelog and Updates
 Stay informed about the latest enchantments and updates to the library. Our [Changelog] is meticulously maintained by the keeper of records.
 
-Contact the Mages
+## Contact the Mages
 For direct communication with the High Mages behind BasecampWizardry, visit our [Contact Page].
