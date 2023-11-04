@@ -27,7 +27,7 @@ To delve deeper into the secrets of a project, cast the following spell:
 # Replace 'project_id' with the id of the project you wish to inspect
 detailed_project = basecamp.get_project_details(project_id=12345)
 print(f"📖 Title: {detailed_project.title}")
-print(f"🗓️ Last Updated: {detailed_project.last_updated}")
+print(f"🗓️ Last Updated: {detailed_project.last_updated}")'''
 print(f"👥 Participants: {', '.join(participant.name for participant in detailed_project.participants)}")
 
 This incantation will reveal the hidden details of your project, from the last update to the list of participants woven into its fabric.
