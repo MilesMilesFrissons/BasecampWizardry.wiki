@@ -45,7 +45,7 @@ Learn the basic spells to interact with the Basecamp realm:
 ## Summoning Your Projects
 Planting a Thought (Creating a Todo)
 Gazing into the Future (Fetching Upcoming Events)
-Each spell is documented with examples in our [Usage and Spells] section.
+Each spell is documented with examples in our [Sorcerer's Steps](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki/Sorcerer's-Steps) section.
 
 ## Advanced Wizardry
 For those who wish to delve deeper into the arcane arts, our [Advanced Wizardry] section covers complex filtering, direct communication with Basecamp spirits, and manipulating the sands of time (updating deadlines).
