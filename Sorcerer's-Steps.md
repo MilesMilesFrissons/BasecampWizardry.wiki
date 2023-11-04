@@ -3,6 +3,7 @@ Welcome, intrepid mages, to the "Sorcerer's Steps" – your enchanted pathway to
 
 ## 🌟 Step 1: Summoning the Library
 Before you can cast your first spell, you must summon the BasecampWizardry library into your realm of development.
+
 pip install basecampwizardry
 
 ## 📜 Step 2: Wielding Your Token
