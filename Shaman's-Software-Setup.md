@@ -7,7 +7,8 @@ Before you embark on this journey, you must possess:
 Python 3.6 or higher, the language of the serpents, installed upon your machine.
 A Basecamp account, your digital totem to the realm of project spirits.
 A personal access token from Basecamp, the key to the spirit world.
-Step 1: Python Invocation
+
+## **Step 1: Python Invocation**
 Ensure that Python's latest incantations are woven into your system. You can confirm the presence of Python and its pip acolyte by conjuring the following spells in your command terminal:
 python --version
 pip --version
