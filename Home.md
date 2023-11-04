@@ -47,7 +47,7 @@ Gazing into the Future (Fetching Upcoming Events)
 Each spell is documented with examples in our [Arcane Archives](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki/Arcane-Archives) section.
 
 ## Advanced Wizardry
-For those who wish to delve deeper into the arcane arts, our [Advanced Wizardry] section covers complex filtering, direct communication with Basecamp spirits, and manipulating the sands of time (updating deadlines).
+For those who wish to delve deeper into the arcane arts, our [Advanced Wizardry](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki/Advanced-Wizardry) section covers complex filtering, direct communication with Basecamp spirits, and manipulating the sands of time (updating deadlines).
 
 ## Contribution and Collaboration
 Join our circle of mages by contributing to the BasecampWizardry project. Whether it's through spell enhancement, potion recipes, or documentation, your wisdom is welcome. See our [Contribution Guide] for more details.
