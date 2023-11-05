@@ -3,7 +3,7 @@ Embark on a mystical journey with BasecampWizardry, the enchanted library design
 
 ## 📜 Table of Contents
 
-[Introduction]
+[Introduction](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki#introduction)
 [Features Overview]
 [Installation]
 [Getting Started]
