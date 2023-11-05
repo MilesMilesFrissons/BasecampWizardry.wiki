@@ -4,15 +4,15 @@ Embark on a mystical journey with BasecampWizardry, the enchanted library design
 ## 📜 Table of Contents
 
 [Introduction](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki#introduction)
-[Features Overview]
-[Installation]
-[Getting Started]
-[Usage and Spells]
-[Advanced Wizardry]
-[Contribution and Collaboration]
-[Support and Community]
-[Changelog and Updates]
-[Contact the Mages]
+[Features Overview](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki#features-overview)
+[Installation](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki#installation)
+[Getting Started](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki#getting-started)
+[Usage and Spells](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki#usage-and-spells)
+[Advanced Wizardry](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki#advanced-wizardry)
+[Contribution and Collaboration](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki#contribution-and-collaboration)
+[Support and Community](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki#support-and-community)
+[Changelog and Updates](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki#changelog-and-updates)
+[Contact the Mages](https://github.com/MilesMilesFrissons/BasecampWizardry/wiki#contact-the-mages)
 
 ## Introduction
 
